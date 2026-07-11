@@ -1,0 +1,6 @@
+fastapi[standard]
+sqlalchemy
+psycopg2-binary
+redis
+opensearch-py
+pydantic
